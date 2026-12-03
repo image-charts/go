@@ -1,0 +1,13 @@
+# Test binaries, coverage and profiles
+*.test
+*.out
+coverage/
+
+# Images written by the examples
+chart.png
+
+# Local workspace files
+go.work
+go.work.sum
+
+.DS_Store
